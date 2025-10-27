@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>单行文字溢出用省略号显示</title>
+    <style>
+        /* 单行文字溢出用省略号显示...必须满足三个条件 */
+
+        div {
+            width: 150px;
+            height: 80px;
+            background-color: pink;
+            margin: 100px auto;
+            /* 更多细节看PPT */
+            /* 1.先强制一行内显示文字 */
+            white-space: nowrap;
+            /* 2.超出部分隐藏 */
+            overflow: hidden;
+            /* 3.文字用省略号代替超出部分 */
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        啥也不说，此处省略一万字
+    </div>
+</body>
+
+</html>

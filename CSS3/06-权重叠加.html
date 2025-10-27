@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>权重叠加</title>
+</head>
+<style>
+    /* 复合选择器会有叠加问题 */
+    /* li权重为0，0，0，1 */
+    li {
+        color: red;
+    }
+
+    /* ul li权重为 0，0，0，1+0，0，0，1=0，0，0，2； */
+    ul li {
+        color: green;
+    }
+</style>
+
+<body>
+    <ul>
+        <li>豌杂面</li>
+        <li>豌豆尖</li>
+        <li>狼牙土豆</li>
+        <li>凉虾</li>
+        <li>烤鱼</li>
+    </ul>
+</body>
+
+</html>

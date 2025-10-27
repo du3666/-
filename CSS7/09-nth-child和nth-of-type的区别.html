@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nth-child和nth-of-type的区别</title>
+    <style>
+        /* nth-child执行时会把所有盒子都排列序号，再去看选中的孩子是否满足条件 */
+        section div:nth-child(1) {
+            color: red;
+        }
+
+        /* nth-of-type会把指定的盒子排列序号 ,只会看选中的孩子是否满足条件 */
+        section div:nth-of-type(1) {
+            color: pink;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 区别 -->
+    <section>
+        <p>光头强</p>
+        <div>熊大</div>
+        <div>熊二</div>
+    </section>
+</body>
+
+</html>

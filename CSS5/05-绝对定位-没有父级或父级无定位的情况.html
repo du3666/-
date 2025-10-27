@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绝对定位-没有父级或父级无定位的情况</title>
+    <style>
+        .father {
+            width: 500px;
+            height: 500px;
+            background-color: skyblue;
+        }
+
+        /* 绝对定位是元素在移动时,相对于它的祖先元素来说的 */
+        /* position:absolute */
+        /* 若没有父级或父级无定位,则以浏览器为准 */
+        .son {
+            position: absolute;
+            /* top: 10px;
+            left: 10px; */
+            left: 20px;
+            bottom: 20px;
+            height: 200px;
+            width: 200px;
+            background-color: pink;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="father">
+        <div class="son"></div>
+    </div>
+</body>
+
+</html>

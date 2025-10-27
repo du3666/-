@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>行高的继承</title>
+    <style>
+        body {
+            color: pink;
+            /* 1.5意思是行高是字体大小的1.5倍 */
+            font: 12px/1.5 "Microsoft YaHei";
+        }
+
+        div {
+            /* 子元素继承了父元素body的行高1.5 */
+            /* 这个1.5就是当前文字大小的1.5倍 */
+            font-size: 14px;
+        }
+
+        /* 细节看PPT */
+    </style>
+</head>
+
+<body>
+    <div>长风破浪会有时，直挂云帆济沧海</div>
+    <p>长风破浪会有时，直挂云帆济沧海</p>
+</body>
+
+</html>

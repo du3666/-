@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>计算盒子宽度calc()函数</title>
+    <style>
+        .father {
+            width: 300px;
+            height: 300px;
+            background-color: pink;
+        }
+
+        .son {
+            /* 括号里可进行加减乘除运算 */
+            width: calc(100% - 30px);
+            height: 100px;
+            background-color: skyblue;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 需求我们的子盒子宽度永远比父盒子小30px -->
+    <div class="father">
+        <div class="son"></div>
+    </div>
+</body>
+
+</html>

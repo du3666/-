@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3图片模糊处理</title>
+    <style>
+        img {
+            /* blur是一个函数，数值越大，图像越模糊 */
+            filter: blur(5px);
+        }
+
+        img:hover {
+            filter: blur(0);
+        }
+    </style>
+</head>
+
+<body>
+    <img src="../CSS5/images/pig.jpg" alt="">
+</body>
+
+</html>

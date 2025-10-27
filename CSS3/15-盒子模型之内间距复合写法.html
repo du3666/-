@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>盒子模型内边距padding</title>
+    <style>
+        div {
+            /* 内边距会影响盒子大小，会撑大盒子 */
+            /* 但是如果没有指定盒子的height/weight，那么padding就不会撑开盒子的高度/宽度 */
+            width: 200px;
+            height: 200px;
+            background-color: pink;
+            /* padding-left: 20px;
+            padding-top: 20px; */
+            /* 内间距复合写法(简写) */
+            padding: 5px;
+            /* 代表上下左右都是5px */
+            /* padding: 5px 10px; */
+            /* 2个值，代表上下5px，左右10px； */
+            /* padding: 5px 10px 15px; */
+            /* 3个值， 上5px，左右10px， 下15px */
+            /* padding: 5px 10px 15px 20px; */
+            /* 4个值， 上5px，右10px，下15px，左20px   顺时针 */
+        }
+    </style>
+</head>
+
+<body>
+    <div>盒子内容是content盒子内容是content盒子内容是content盒子内容是content盒子内容是content</div>
+</body>
+
+</html>

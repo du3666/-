@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3新增属性选择器</title>
+    <style>
+        /* 必须是input，但是同时具有value属性才会被选中 */
+        /* input[value] {
+            color: red;
+        } */
+
+        input[type=text] {
+            color: blue;
+        }
+
+        /* 首先是div，然后具有class属性，并且属性值以icon开头 */
+        div[class^=icon] {
+            color: red;
+        }
+
+        section[class$=data] {
+            color: purple;
+        }
+
+        /* 类选择器，伪类选择器，属性选择器权重为10 */
+        /* 更多内容看PPT */
+    </style>
+</head>
+
+<body>
+    <!-- 1.利用属性选择器就可以不借助类或id选择器 -->
+    <!-- <input type="text" value="请输入用户名">
+    <input type="text"> -->
+    <!-- 2.属性选择器还可以用来选择某个属性的值  重点 -->
+    <input type="text" name="" id="" value="6666">
+    <input type="password" name="" id="">
+    <!-- 3.属性选择器还可以属性值开头的某些元素 -->
+    <div class="icon1">小图标1</div>
+    <div class="icon2">小图标2</div>
+    <div class="icon3">小图标3</div>
+    <div class="icon4">小图标4</div>
+    <div>我是打酱油的</div>
+    <!-- 4.属性选择器可以选择属性值结尾的某些元素 -->
+    <section class="icon1-data">我是安其拉</section>
+    <section class="icon2-data">我是妲己</section>
+    <section class="icon3-dico">我是甄姬</section>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3新增伪元素选择器</title>
+    <style>
+        /* 细节看PPT */
+        div {
+            background-color: pink;
+            width: 200px;
+            height: 200px;
+        }
+
+        /* 创建的元素是行内元素 */
+        div::before {
+            /* 这个content是必须要写的 */
+            content: "hello";
+            color: red;
+        }
+
+        /* 创建的元素在内容前面 */
+
+        div::after {
+            content: 'dddd';
+            color: aqua;
+        }
+
+        /* 创建的元素在内容后面 */
+        /* 伪元素选择器权重为1 */
+    </style>
+</head>
+
+<body>
+    <div>6666</div>
+</body>
+
+</html>

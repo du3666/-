@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=-, initial-scale=1.0">
+    <title>CSS3新增属性过渡</title>
+    <style>
+        /* transition:要过渡的属性  花费的时间  运动曲线  何时开始； */
+        /* 具体细节看PPT */
+        /* 谁做过渡给谁加 */
+        div {
+            width: 200px;
+            height: 100px;
+            background-color: pink;
+            /* 多属性变化写法 */
+            /* transition: width 1s ease-in-out 0s, height 1s ease-in-out 0s, background-color 1s ease-in-out 0s; */
+            transition: all 1s ease-in-out 0s;
+        }
+
+        div:hover {
+            width: 400px;
+            height: 200px;
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div></div>
+</body>
+
+</html>

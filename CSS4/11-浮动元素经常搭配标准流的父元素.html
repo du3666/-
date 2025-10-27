@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浮动元素经常搭配标准流的父元素</title>
+    <style>
+        /* 为了约束浮动元素，我们网页布局一般采取的策略是
+        先用标准流的父元素排列上下位置，之后内部子元素采取浮动排列左右位置，符合网页布局第一准则 */
+        .box {
+            width: 1200px;
+            height: 460px;
+            background-color: pink;
+            margin: 0 auto;
+
+        }
+
+        .left {
+            width: 230px;
+            height: 460px;
+            background-color: #6666;
+            float: left;
+        }
+
+        .right {
+            width: 970px;
+            height: 460px;
+            float: left;
+            background-color: skyblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="left">左侧</div>
+        <div class="right">右侧</div>
+    </div>
+</body>
+
+</html>

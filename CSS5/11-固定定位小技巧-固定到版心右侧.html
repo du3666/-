@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>固定定位小技巧-固定到版心右侧</title>
+    <style>
+        /* 小算法：
+        1.让固定定位的盒子，left:50%，走到浏览器可视区的一半
+        2.让固定定位的盒子margin-let：版心宽度的一半距离。多走版心宽度的一半 */
+        .w {
+            width: 800px;
+            height: 1400px;
+            background-color: skyblue;
+            margin: 0 auto;
+        }
+
+        .fixde {
+            position: fixed;
+            left: 50%;
+            margin-left: 400px;
+            width: 50px;
+            height: 150px;
+            background-color: pink;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fixde"></div>
+    <div class="w">版心盒子，800像素</div>
+</body>
+
+</html>

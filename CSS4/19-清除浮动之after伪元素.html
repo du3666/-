@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>清除浮动之after伪元素</title>
+    <style>
+        .clearfix:after {
+            content: "";
+            display: block;
+            height: 0;
+            clear: both;
+            visibility: hidden;
+        }
+
+        /* IE6、7专用 */
+        /* .clearfix {
+            *zoom: 1;
+        } */
+
+        .box {
+            width: 800px;
+            background-color: pink;
+            margin: 0 auto;
+            border: 1px solid blue;
+        }
+
+
+        .damao {
+            width: 200px;
+            height: 200px;
+            background-color: purple;
+            float: left;
+        }
+
+        .ermao {
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+            float: left;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box clearfix">
+        <div class="damao">大毛</div>
+        <div class="ermao">二毛</div>
+    </div>
+</body>
+
+</html>

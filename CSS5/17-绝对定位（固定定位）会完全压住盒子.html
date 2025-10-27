@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绝对定位（固定定位）会完全压住盒子</title>
+    <style>
+        /* 1.浮动的元素不会压住下面标准流的盒子，浮动最初产生的目的是让文字环绕图片的 */
+        /* 2.绝对（固定）定位会压住下面标准流的所有内容 */
+        .box {
+            float: left;
+            width: 150px;
+            height: 150px;
+            background-color: skyblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <p>大鹏一日乘风起，扶摇直上九万里</p>
+</body>
+
+</html>

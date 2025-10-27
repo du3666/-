@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>定位的叠放顺序</title>
+    <style>
+        /* 在使用定位布局时，可用z-index来控制盒子的前后顺序 */
+        /* 语法：z-index:1; */
+        /* 1.数值可以是正整数，负数或者0，默认是auto，数值越大，盒子越靠上 */
+        /* 2.如果属性值相同，则按照书写顺序，后来居上 */
+        /* 3.数字后面不能加单位 */
+        /* 4.只有定位的盒子才有z-index属性 */
+        .box {
+            height: 200px;
+            width: 200px;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .xiongda {
+            background-color: red;
+            z-index: 1;
+        }
+
+        .xionger {
+            background-color: green;
+            left: 50px;
+            top: 50px;
+        }
+
+        .qiangge {
+            background-color: blue;
+            left: 100px;
+            top: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="xiongda box">熊大</div>
+    <div class="xionger box">熊二</div>
+    <div class="qiangge box">光头强</div>
+</body>
+
+</html>

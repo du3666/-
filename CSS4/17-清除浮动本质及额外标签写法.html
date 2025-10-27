@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>清除浮动本质及额外标签写法</title>
+    <style>
+        /* 细节看PPT */
+        .box {
+            width: 800px;
+
+            background-color: pink;
+            margin: 0 auto;
+            border: 1px solid blue;
+        }
+
+
+        .damao {
+            width: 200px;
+            height: 200px;
+            background-color: purple;
+            float: left;
+        }
+
+        .ermao {
+            width: 200px;
+            height: 200px;
+            background-color: skyblue;
+            float: left;
+        }
+
+        /* 额外标签写法 */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="damao">大毛</div>
+        <div class="ermao">二毛</div>
+        <!-- 这个新增元素必须是块级元素 -->
+        <div class="clear"></div>
+    </div>
+</body>
+
+</html>

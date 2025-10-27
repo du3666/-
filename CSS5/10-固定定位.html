@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>固定定位</title>
+    <style>
+        /* 固定定位是固定于浏览器的可视区位置，让页面滚动时元素的位置不会发生改变 */
+        /* 语法   position;fixed */
+        /* 特点： */
+        /* 1.以浏览器的可视窗口为参照点移动元素，跟父元素没关系，不随滚动条滚动 */
+        /* 2.固定定位不占有原先位置（脱标） */
+        body {
+            height: 3000px;
+        }
+
+        .dj {
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dj">
+        <img src="../CSS4/study/images/hot.png" alt="">
+    </div>
+</body>
+
+</html>
